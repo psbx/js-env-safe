@@ -1,0 +1,12 @@
+{
+  "name": "js-env-safe",
+  "version": "0.1.0",
+  "bin": {
+    "env-safe": "index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "devDependencies": {}
+}
